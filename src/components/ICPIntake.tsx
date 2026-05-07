@@ -25,7 +25,7 @@ export default function ICPIntake({
           Step 1 of 3
         </p>
         <h2 className="heading-display text-3xl sm:text-4xl mb-3">
-          Quick — who&apos;s your ICP?
+          Quick. Who&apos;s your ICP?
         </h2>
         <p className="text-ink/70">
           You&apos;ve probably done this work already. We just need the

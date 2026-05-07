@@ -16,12 +16,12 @@ export function buildMarkdown(icp: ICP, output: GeneratedOutput): string {
 
 ## Your ICP (for reference)
 
-- **Industry:** ${icp.industry || '—'}
-- **Role:** ${icp.role || '—'}
-- **Company size:** ${icp.companySize || '—'}
-- **Problem you solve:** ${icp.problem || '—'}
-- **Where they hang out:** ${icp.hangouts || '—'}
-- **What they read/listen to:** ${icp.reads || '—'}
+- **Industry:** ${icp.industry || '_(not provided)_'}
+- **Role:** ${icp.role || '_(not provided)_'}
+- **Company size:** ${icp.companySize || '_(not provided)_'}
+- **Problem you solve:** ${icp.problem || '_(not provided)_'}
+- **Where they hang out:** ${icp.hangouts || '_(not provided)_'}
+- **What they read/listen to:** ${icp.reads || '_(not provided)_'}
 
 ---
 
@@ -39,7 +39,7 @@ ${bullets(profile.whatTheyCareAbout)}
 ### Why they would partner with you
 ${bullets(profile.whyTheyWouldPartner)}
 
-### Red flags — pass on partners who…
+### Red flags. Pass on partners who…
 ${bullets(profile.redFlags)}
 
 ---
@@ -79,7 +79,7 @@ ${pitch.openingMessage}
 
 ---
 
-*Built with IAP Finder. Framework by Danay — danay.net*
+*Built with IAP Finder. Framework by Danay (danay.net)*
 `
 }
 

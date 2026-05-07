@@ -35,7 +35,7 @@ export default function Results({
       {/* Header */}
       <div className="mb-8">
         <p className="text-rose font-mono text-xs uppercase tracking-widest mb-2">
-          Step 3 of 3 — Your IAP Package
+          Step 3 of 3: Your IAP Package
         </p>
         <h2 className="heading-display text-3xl sm:text-4xl mb-3">
           Meet your{' '}
@@ -119,7 +119,7 @@ function ProfileView({ output }: { output: ReturnType<typeof generateIAPOutput>[
         <BulletList items={output.whyTheyWouldPartner} />
       </Section>
 
-      <Section title="Red flags — pass on partners who…">
+      <Section title="Red flags. Pass on partners who…">
         <BulletList items={output.redFlags} />
       </Section>
     </div>
@@ -229,7 +229,7 @@ function BulletList({ items }: { items: string[] }) {
   if (!items.length) {
     return (
       <p className="text-ink/40 italic text-sm">
-        Nothing here yet — go back and fill in more detail to get richer output.
+        Nothing here yet. Go back and fill in more detail to get richer output.
       </p>
     )
   }

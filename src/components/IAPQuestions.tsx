@@ -51,7 +51,7 @@ export default function IAPQuestions({
       <div className="mb-8">
         <div className="flex items-center justify-between mb-3">
           <p className="text-rose font-mono text-xs uppercase tracking-widest">
-            Step 2 of 3 — Question {question.number} of {IAP_QUESTIONS.length}
+            Step 2 of 3. Question {question.number} of {IAP_QUESTIONS.length}
           </p>
           <p className="text-xs text-ink/50">
             {totalAnswered} of {IAP_QUESTIONS.length} answered

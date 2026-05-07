@@ -4,8 +4,8 @@ How to get this running locally and pushed to GitHub, with as little friction as
 
 ## What you need installed
 
-1. **Node.js** (version 18 or higher) — [download here](https://nodejs.org)
-2. **GitHub Desktop** — [download here](https://desktop.github.com) (easiest path; no terminal git needed)
+1. **Node.js** (version 18 or higher). [Download here](https://nodejs.org)
+2. **GitHub Desktop**. [Download here](https://desktop.github.com) (easiest path; no terminal git needed)
 3. A **GitHub account**
 
 ## First-time setup (5 minutes)
@@ -30,7 +30,7 @@ This downloads everything the app needs. It'll take a minute or two the first ti
 npm run dev
 ```
 
-You'll see something like `Local: http://localhost:5173`. Open that in your browser. Boom — it's running.
+You'll see something like `Local: http://localhost:5173`. Open that in your browser. Boom. It's running.
 
 ### 4. Stop the server
 
@@ -40,7 +40,7 @@ Press `Ctrl+C` in the terminal.
 
 1. Open **GitHub Desktop**
 2. **File → Add Local Repository** → choose your `iap-finder` folder
-3. It'll say "this isn't a git repository — create one?" → click **Create**
+3. It'll say "this isn't a git repository, create one?" → click **Create**
 4. Write a commit message like "Initial commit: IAP Finder MVP"
 5. Click **Commit to main**
 6. Click **Publish repository** at the top
@@ -57,7 +57,7 @@ The fastest way to get a live link to put on your GitHub profile:
 1. Go to [vercel.com](https://vercel.com), sign in with GitHub
 2. Click **Add New → Project**
 3. Pick your `iap-finder` repo
-4. Click **Deploy** (Vercel auto-detects Vite — no config needed)
+4. Click **Deploy** (Vercel auto-detects Vite, no config needed)
 5. In ~30 seconds you have a live URL like `iap-finder.vercel.app`
 
 ### Option B: GitHub Pages
@@ -85,4 +85,4 @@ Once it's running and pushed:
 - Pin this repo on your GitHub profile
 - Add the live demo URL to the repo description
 - Take a screenshot of the app and add it to the README under a `## Screenshots` section
-- Tweet/post about it linking back to your blog post — it's literally an interactive version of the framework
+- Tweet/post about it linking back to your blog post. It's literally an interactive version of the framework

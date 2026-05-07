@@ -2,7 +2,7 @@
 
 > Stop chasing affiliates. Start finding the people your customers already trust.
 
-A guided web app that helps brand owners, affiliate managers, and growth folks identify their **Ideal Affiliate Partner (IAP)** — the creators, communities, and consultants their Ideal Customer Profile (ICP) already follows, reads, and listens to.
+A guided web app that helps brand owners, affiliate managers, and growth folks identify their **Ideal Affiliate Partner (IAP)**. That's the creators, communities, and consultants their Ideal Customer Profile (ICP) already follows, reads, and listens to.
 
 Built on the IAP framework from [*"Don't You Want Me?" Why Your ICP Isn't Ignoring You… They Just Don't Know You Yet*](https://danay.net/dont-you-want-me-why-your-icp-isnt-ignoring-you-they-just-dont-know-you-yet/) by Danay.
 
@@ -14,18 +14,18 @@ Your ideal customer probably *does* want what you're selling. They just don't kn
 
 Most affiliate strategy tells you to "recruit more affiliates." That's a grind.
 
-The IAP framework flips it: instead of building trust from scratch, you partner with the people who already have it.
+The IAP framework flips it. Instead of building trust from scratch, you partner with the people who already have it.
 
 ## What This App Does
 
 IAP Finder walks you through a guided 3-stage flow:
 
-1. **ICP Intake** — capture who your ideal customer is and where they hang out
-2. **8 IAP Diagnostic Questions** — the heart of the framework, surfacing where trust already lives
+1. **ICP Intake.** Capture who your ideal customer is and where they hang out
+2. **8 IAP Diagnostic Questions.** The heart of the framework, surfacing where trust already lives
 3. **Generated Outputs:**
-   - 📄 **IAP Profile** — a one-pager describing your ideal partner archetype
-   - 🔍 **Research Action Plan** — exactly where to look and what to map
-   - 🤝 **Partnership Pitch Framework** — what to offer beyond a commission so you stop sounding like every other affiliate program
+   - 📄 **IAP Profile.** A one-pager describing your ideal partner archetype
+   - 🔍 **Research Action Plan.** Exactly where to look and what to map
+   - 🤝 **Partnership Pitch Framework.** What to offer beyond a commission so you stop sounding like every other affiliate program
 
 All outputs are downloadable as Markdown.
 
@@ -44,11 +44,11 @@ Your ICP tells you *who* matters. Your IAP determines whether you ever get a sho
 
 ## Tech Stack
 
-- **React 18** + **Vite** for fast dev experience
+- **React 18** plus **Vite** for fast dev experience
 - **TypeScript** for type safety
 - **Tailwind CSS** for styling
-- **No backend (yet)** — fully client-side, deployable to GitHub Pages or Vercel
-- **Architected for AI**: the profile-generation logic lives in `src/lib/generator.ts` as a clean, swappable module. Drop in a Claude API call when you're ready.
+- **No backend (yet).** Fully client-side, deployable to GitHub Pages or Vercel
+- **Architected for AI.** The profile-generation logic lives in `src/lib/generator.ts` as a clean, swappable module. Drop in a Claude API call when you're ready.
 
 ## Getting Started
 
@@ -86,9 +86,9 @@ iap-finder/
 │   │   ├── storage.ts      # localStorage helpers for in-progress sessions
 │   │   └── export.ts       # Markdown export utilities
 │   ├── styles/
-│   │   └── index.css       # Tailwind + custom styles
+│   │   └── index.css       # Tailwind plus custom styles
 │   ├── types.ts            # Shared TypeScript types
-│   ├── App.tsx             # Main app + flow state machine
+│   ├── App.tsx             # Main app plus flow state machine
 │   └── main.tsx            # Entry point
 ├── public/                 # Static assets
 ├── index.html
@@ -103,9 +103,9 @@ iap-finder/
 - [x] MVP: rules-based generator with the 8-question flow
 - [ ] Claude API integration for personalized IAP suggestions based on niche
 - [ ] PDF export (in addition to Markdown)
-- [ ] Saved sessions (localStorage → optional cloud sync)
+- [ ] Saved sessions (localStorage to optional cloud sync)
 - [ ] Shareable IAP profile links
-- [ ] Browser extension: tag potential IAPs while browsing LinkedIn / Substack / YouTube
+- [ ] Browser extension: tag potential IAPs while browsing LinkedIn, Substack, or YouTube
 
 ## Credits
 

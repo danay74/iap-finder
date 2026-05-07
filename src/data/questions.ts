@@ -49,7 +49,7 @@ export const IAP_QUESTIONS: IAPQuestion[] = [
     placeholder:
       'What separates an influencer from a poster? List the signals you look for...',
     helper:
-      'Volume metrics lie. Comments, replies, "I bought this because she said so" — those tell the truth.',
+      'Volume metrics lie. Comments, replies, "I bought this because she said so". Those tell the truth.',
   },
   {
     key: 'brandAlignment',

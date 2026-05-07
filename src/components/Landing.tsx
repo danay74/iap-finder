@@ -17,7 +17,7 @@ export default function Landing({ onStart }: LandingProps) {
         </h1>
         <p className="text-lg sm:text-xl text-ink/70 max-w-2xl mx-auto leading-relaxed">
           The fastest way to become wanted is to be introduced by someone your
-          audience already trusts. This tool helps you find that someone — your{' '}
+          audience already trusts. This tool helps you find that someone, your{' '}
           <strong className="text-ink">Ideal Affiliate Partner.</strong>
         </p>
 
@@ -39,7 +39,7 @@ export default function Landing({ onStart }: LandingProps) {
       {/* ICP vs IAP table */}
       <section className="mb-16 animate-slide-up">
         <h2 className="heading-display text-2xl mb-6 text-center">
-          ICP vs. IAP — the obligatory table
+          ICP vs. IAP: the obligatory table
         </h2>
         <div className="bg-white border-2 border-ink/10 rounded-2xl overflow-hidden shadow-sm">
           <div className="grid grid-cols-2 divide-x divide-ink/10">
