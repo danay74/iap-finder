@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background-color: #faf6f0;
+  color: #1a1a1a;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle paper texture background */
+body {
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(217, 79, 112, 0.04), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(200, 148, 86, 0.05), transparent 40%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-ink text-cream font-medium rounded-full hover:bg-rose transition-colors duration-200;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-transparent text-ink border-2 border-ink font-medium rounded-full hover:bg-ink hover:text-cream transition-colors duration-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border-2 border-ink/15 rounded-lg focus:border-rose focus:outline-none transition-colors duration-200 font-body;
+  }
+
+  .label {
+    @apply block text-sm font-semibold text-ink/80 mb-2 uppercase tracking-wide;
+  }
+
+  .heading-display {
+    @apply font-display font-semibold tracking-tight;
+  }
+}
